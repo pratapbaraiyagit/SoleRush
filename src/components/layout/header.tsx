@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, ShoppingBag } from "lucide-react";
+import { Menu, X, ShoppingBag, ShoppingBasket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -80,7 +80,10 @@ export function Header() {
                     <span className="sr-only">Shopping Bag</span>
                 </Button>
                 <Button asChild className="hidden md:inline-flex">
-                  <Link href="/collection">Get Yours</Link>
+                  <Link href="/get-yours">
+                    <ShoppingBasket className="mr-2 h-5 w-5" />
+                    Get Yours
+                  </Link>
                 </Button>
                 <Button
                     variant="ghost"
@@ -130,7 +133,10 @@ export function Header() {
                   </Link>
                 ))}
                 <Button asChild size="lg" className="mt-8">
-                  <Link href="/collection">Get Yours</Link>
+                  <Link href="/get-yours">
+                    <ShoppingBasket className="mr-2 h-5 w-5" />
+                    Get Yours
+                  </Link>
                 </Button>
               </nav>
             </div>
