@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Instagram, Twitter, Facebook } from 'lucide-react';
+import { Logo } from "../ui/logo";
 
 const socialLinks = [
   { icon: Instagram, href: "#", name: "Instagram" },
@@ -22,9 +23,7 @@ export function Footer() {
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="lg:col-span-1">
-                <h3 className="text-2xl font-bold font-headline text-primary-foreground">
-                    Sole<span className="text-primary">Rush</span>
-                </h3>
+                <Logo />
                 <p className="mt-4 text-muted-foreground text-sm">Bold Steps, Beautiful Soles. Join the movement.</p>
                 <div className="flex space-x-4 mt-6">
                     {socialLinks.map((social) => (

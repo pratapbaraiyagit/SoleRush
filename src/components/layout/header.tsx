@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ShoppingBag, ShoppingBasket } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { Logo } from "../ui/logo";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -46,8 +47,8 @@ export function Header() {
       >
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-20">
-            <Link href="/" className="text-2xl font-bold font-headline text-primary-foreground">
-              Sole<span className="text-primary">Rush</span>
+            <Link href="/">
+              <Logo />
             </Link>
 
             <nav className="hidden md:flex items-center space-x-8">
@@ -112,8 +113,8 @@ export function Header() {
           >
             <div className="container mx-auto px-4 h-full">
               <div className="flex items-center justify-between h-20">
-                <Link href="/" onClick={() => setIsMenuOpen(false)} className="text-2xl font-bold font-headline text-primary-foreground">
-                    Sole<span className="text-primary">Rush</span>
+                <Link href="/" onClick={() => setIsMenuOpen(false)}>
+                    <Logo />
                 </Link>
                 <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)}>
                   <X className="h-6 w-6" />
