@@ -75,9 +75,11 @@ export function Header() {
             </nav>
 
             <div className="flex items-center gap-4">
-                <Button variant="ghost" size="icon" className="hidden md:inline-flex">
+                <Button asChild variant="ghost" size="icon" className="hidden md:inline-flex">
+                  <Link href="/cart">
                     <ShoppingBag className="h-5 w-5" />
                     <span className="sr-only">Shopping Bag</span>
+                  </Link>
                 </Button>
                 <Button asChild className="hidden md:inline-flex">
                   <Link href="/get-yours">
@@ -122,8 +124,8 @@ export function Header() {
                 {navLinks.map((link) => (
                   <Link
                     key={link.href}
-                    href={link.href}
                     onClick={() => setIsMenuOpen(false)}
+                    href={link.href}
                     className={cn(
                       "text-2xl font-medium transition-colors hover:text-primary",
                       pathname === link.href ? "text-primary" : "text-muted-foreground"
@@ -132,8 +134,14 @@ export function Header() {
                     {link.label}
                   </Link>
                 ))}
-                <Button asChild size="lg" className="mt-8">
-                  <Link href="/get-yours">
+                 <Button asChild size="lg" className="mt-4">
+                    <Link href="/cart" onClick={() => setIsMenuOpen(false)}>
+                        <ShoppingBag className="mr-2 h-5 w-5" />
+                        Your Cart
+                    </Link>
+                </Button>
+                <Button asChild size="lg" className="mt-4">
+                  <Link href="/get-yours" onClick={() => setIsMenuOpen(false)}>
                     <ShoppingBasket className="mr-2 h-5 w-5" />
                     Get Yours
                   </Link>
