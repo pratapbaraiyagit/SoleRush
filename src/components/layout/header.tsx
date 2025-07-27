@@ -79,7 +79,9 @@ export function Header() {
                     <ShoppingBag className="h-5 w-5" />
                     <span className="sr-only">Shopping Bag</span>
                 </Button>
-                <Button className="hidden md:inline-flex">Get Yours</Button>
+                <Button asChild className="hidden md:inline-flex">
+                  <Link href="/collection">Get Yours</Link>
+                </Button>
                 <Button
                     variant="ghost"
                     size="icon"
@@ -127,7 +129,9 @@ export function Header() {
                     {link.label}
                   </Link>
                 ))}
-                <Button size="lg" className="mt-8">Get Yours</Button>
+                <Button asChild size="lg" className="mt-8">
+                  <Link href="/collection">Get Yours</Link>
+                </Button>
               </nav>
             </div>
           </motion.div>
