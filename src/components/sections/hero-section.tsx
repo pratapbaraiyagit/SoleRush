@@ -90,7 +90,7 @@ export function HeroSection() {
                     variants={imageVariants}
                 >
                     <Image
-                        src="https://placehold.co/800x600/F97316/FFFFFF"
+                        src="https://dummyimage.com/800x600"
                         alt="Featured shoe"
                         width={800}
                         height={600}

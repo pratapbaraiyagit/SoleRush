@@ -7,7 +7,7 @@ export const shoes: Shoe[] = [
     name: 'Aero-Glide Max',
     category: 'Running',
     price: 160,
-    imageUrl: 'https://placehold.co/800x600/0F172A/FFFFFF',
+    imageUrl: 'https://dummyimage.com/800x600',
     description: 'Experience unparalleled comfort and performance with the Aero-Glide Max. Featuring our latest cushioning technology and a breathable mesh upper, this shoe is perfect for long-distance runs and everyday wear.',
     details: [
       'Lightweight FlyKnit upper for breathability.',
@@ -25,7 +25,7 @@ export const shoes: Shoe[] = [
     name: 'Urban Strider v2',
     category: 'Streetwear',
     price: 120,
-    imageUrl: 'https://placehold.co/800x600/F97316/FFFFFF',
+    imageUrl: 'https://dummyimage.com/800x600',
     description: 'The Urban Strider v2 blends classic style with modern comfort. Its premium suede and leather upper provides a sophisticated look, while the cushioned sole ensures all-day comfort. Your perfect companion for city exploration.',
     details: [
       'Premium suede and leather construction.',
@@ -43,7 +43,7 @@ export const shoes: Shoe[] = [
     name: 'Terra-Flex Trail',
     category: 'Hiking',
     price: 140,
-    imageUrl: 'https://placehold.co/800x600/64748B/FFFFFF',
+    imageUrl: 'https://dummyimage.com/800x600',
     description: 'Conquer any terrain with the Terra-Flex Trail. Built for durability and grip, this shoe features a waterproof membrane, aggressive lugs for traction, and a rock plate for protection. Adventure awaits.',
     details: [
       'GORE-TEX waterproof membrane.',
@@ -61,7 +61,7 @@ export const shoes: Shoe[] = [
     name: 'Court Classic SE',
     category: 'Lifestyle',
     price: 95,
-    imageUrl: 'https://placehold.co/800x600/F8FAFC/0F172A',
+    imageUrl: 'https://dummyimage.com/800x600',
     description: 'A timeless silhouette with a modern twist. The Court Classic SE features a clean leather upper, subtle branding, and a comfortable insole. The perfect minimalist sneaker for any occasion.',
     details: [
         'Full-grain leather upper.',
@@ -79,7 +79,7 @@ export const shoes: Shoe[] = [
     name: 'Velocity Racer',
     category: 'Running',
     price: 180,
-    imageUrl: 'https://placehold.co/800x600/F97316/0F172A',
+    imageUrl: 'https://dummyimage.com/800x600',
     description: 'Engineered for speed, the Velocity Racer features a carbon-fiber plate and our most responsive foam to help you push your limits. Break your personal bests in style.',
     details: [
         'Full-length carbon-fiber plate for propulsion.',
@@ -94,10 +94,10 @@ export const shoes: Shoe[] = [
 ];
 
 export const collections: Collection[] = [
-    { id: '1', name: 'Running Essentials', imageUrl: 'https://placehold.co/600x800/0F172A/FFFFFF', link: '/collection', },
-    { id: '2', name: 'Streetwear Kicks', imageUrl: 'https://placehold.co/600x800/F97316/FFFFFF', link: '/collection', },
-    { id: '3', name: 'Outdoor & Trail', imageUrl: 'https://placehold.co/600x800/64748B/FFFFFF', link: '/collection', },
-    { id: '4', name: 'Lifestyle Classics', imageUrl: 'https://placehold.co/600x800/F8FAFC/0F172A', link: '/collection', },
+    { id: '1', name: 'Running Essentials', imageUrl: 'https://dummyimage.com/600x800', link: '/collection', },
+    { id: '2', name: 'Streetwear Kicks', imageUrl: 'https://dummyimage.com/600x800', link: '/collection', },
+    { id: '3', name: 'Outdoor & Trail', imageUrl: 'https://dummyimage.com/600x800', link: '/collection', },
+    { id: '4', name: 'Lifestyle Classics', imageUrl: 'https://dummyimage.com/600x800', link: '/collection', },
 ];
 
 
@@ -107,29 +107,29 @@ export const testimonials: Testimonial[] = [
     quote: "The Aero-Glide Max are the most comfortable running shoes I've ever owned. It feels like I'm running on clouds!",
     author: 'Jenna Smith',
     title: 'Marathon Runner',
-    avatarUrl: 'https://placehold.co/100x100.png',
+    avatarUrl: 'https://dummyimage.com/100x100',
   },
   {
     id: 2,
     quote: "SoleRush delivers on style and quality. My Urban Striders get compliments everywhere I go. Definitely my go-to brand now.",
     author: 'Carlos Reyes',
     title: 'Fashion Blogger',
-    avatarUrl: 'https://placehold.co/100x100.png',
+    avatarUrl: 'https://dummyimage.com/100x100',
   },
   {
     id: 3,
     quote: "I took the Terra-Flex on a week-long trek and they were phenomenal. Great support, amazing grip, and they kept my feet dry. 10/10.",
     author: 'Aisha Khan',
     title: 'Adventurer',
-    avatarUrl: 'https://placehold.co/100x100.png',
+    avatarUrl: 'https://dummyimage.com/100x100',
   },
 ];
 
 export const instagramPosts: InstagramPost[] = [
-  { id: 1, imageUrl: 'https://placehold.co/500x500/0F172A/FFFFFF', shoeId: '1' },
-  { id: 2, imageUrl: 'https://placehold.co/500x500/F97316/FFFFFF', shoeId: '2' },
-  { id: 3, imageUrl: 'https://placehold.co/500x500/64748B/FFFFFF', shoeId: '3' },
-  { id: 4, imageUrl: 'https://placehold.co/500x500/F8FAFC/0F172A', shoeId: '4' },
-  { id: 5, imageUrl: 'https://placehold.co/500x500/F97316/0F172A', shoeId: '5' },
-  { id: 6, imageUrl: 'https://placehold.co/500x500/0F172A/F97316', shoeId: '1' },
+  { id: 1, imageUrl: 'https://dummyimage.com/500x500', shoeId: '1' },
+  { id: 2, imageUrl: 'https://dummyimage.com/500x500', shoeId: '2' },
+  { id: 3, imageUrl: 'https://dummyimage.com/500x500', shoeId: '3' },
+  { id: 4, imageUrl: 'https://dummyimage.com/500x500', shoeId: '4' },
+  { id: 5, imageUrl: 'https://dummyimage.com/500x500', shoeId: '5' },
+  { id: 6, imageUrl: 'https://dummyimage.com/500x500', shoeId: '1' },
 ];

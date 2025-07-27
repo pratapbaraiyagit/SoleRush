@@ -83,7 +83,7 @@ export default function ContactPage() {
               </div>
             </div>
             <div className="aspect-video w-full rounded-lg overflow-hidden mt-8">
-                <img src="https://placehold.co/600x400.png" alt="Map to headquarters" className="w-full h-full object-cover" data-ai-hint="city map" />
+                <img src="https://dummyimage.com/600x400" alt="Map to headquarters" className="w-full h-full object-cover" data-ai-hint="city map" />
             </div>
           </div>
         </ScrollReveal>

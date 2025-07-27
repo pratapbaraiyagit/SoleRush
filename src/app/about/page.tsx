@@ -2,9 +2,9 @@ import Image from "next/image";
 import { ScrollReveal } from "@/components/ui/scroll-reveal";
 
 const teamMembers = [
-    { name: 'Alex Chen', role: 'Founder & CEO', imageUrl: 'https://placehold.co/400x400.png' },
-    { name: 'Maria Garcia', role: 'Lead Designer', imageUrl: 'https://placehold.co/400x400.png' },
-    { name: 'Sam Taylor', role: 'Head of Innovation', imageUrl: 'https://placehold.co/400x400.png' },
+    { name: 'Alex Chen', role: 'Founder & CEO', imageUrl: 'https://dummyimage.com/400x400' },
+    { name: 'Maria Garcia', role: 'Lead Designer', imageUrl: 'https://dummyimage.com/400x400' },
+    { name: 'Sam Taylor', role: 'Head of Innovation', imageUrl: 'https://dummyimage.com/400x400' },
 ];
 
 export default function AboutPage() {
@@ -26,7 +26,7 @@ export default function AboutPage() {
 
       <ScrollReveal>
         <Image
-          src="https://placehold.co/1600x600.png"
+          src="https://dummyimage.com/1600x600"
           alt="SoleRush team working"
           width={1600}
           height={600}
@@ -51,7 +51,7 @@ export default function AboutPage() {
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
             <Image
-              src="https://placehold.co/800x600.png"
+              src="https://dummyimage.com/800x600"
               alt="Design sketch of a shoe"
               width={800}
               height={600}

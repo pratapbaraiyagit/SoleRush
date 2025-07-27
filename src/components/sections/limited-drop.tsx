@@ -32,7 +32,7 @@ export function LimitedDrop() {
           </ScrollReveal>
           <ScrollReveal delay={0.2}>
             <Image
-              src="https://placehold.co/800x800/0F172A/F97316"
+              src="https://dummyimage.com/800x800"
               alt="Limited Drop Shoe 'Aura'"
               width={800}
               height={800}
