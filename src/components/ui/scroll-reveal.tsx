@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useInView, useAnimation, Variants } from "framer-motion";
+import { motion, useInView, useAnimation, Variants, useReducedMotion } from "framer-motion";
 import { useRef, useEffect, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
@@ -21,30 +21,31 @@ export function ScrollReveal({
   className,
   once = true,
 }: ScrollRevealProps) {
+  const reduceMotion = useReducedMotion();
   const ref = useRef(null);
   const isInView = useInView(ref, { once });
   const mainControls = useAnimation();
 
   useEffect(() => {
+    if (reduceMotion) return;
     if (isInView) {
       mainControls.start("visible");
     } else if (!once) {
       mainControls.start("hidden");
     }
-  }, [isInView, mainControls, once]);
+  }, [isInView, mainControls, once, reduceMotion]);
 
-  const variants: Variants = {
-    hidden: { opacity: 0, y },
-    visible: { opacity: 1, y: 0 },
-  };
+  const variants: Variants = reduceMotion
+    ? { hidden: { opacity: 1, y: 0 }, visible: { opacity: 1, y: 0 } }
+    : { hidden: { opacity: 0, y }, visible: { opacity: 1, y: 0 } };
 
   return (
     <div ref={ref} className={cn("relative", className)}>
       <motion.div
         variants={variants}
         initial="hidden"
-        animate={mainControls}
-        transition={{ duration, delay, ease: 'easeOut' }}
+        animate={reduceMotion ? undefined : mainControls}
+        transition={reduceMotion ? undefined : { duration, delay, ease: 'easeOut' }}
       >
         {children}
       </motion.div>

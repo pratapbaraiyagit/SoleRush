@@ -51,7 +51,7 @@ export function Header() {
               <Logo />
             </Link>
 
-            <nav className="hidden md:flex items-center space-x-8">
+            <nav className="hidden md:flex items-center space-x-8" aria-label="Primary">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
@@ -93,6 +93,9 @@ export function Header() {
                     size="icon"
                     className="md:hidden"
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    aria-expanded={isMenuOpen}
+                    aria-controls="mobile-menu"
+                    aria-label={isMenuOpen ? "Close menu" : "Open menu"}
                 >
                     <Menu className="h-6 w-6" />
                     <span className="sr-only">Open menu</span>
@@ -105,23 +108,27 @@ export function Header() {
       <AnimatePresence>
         {isMenuOpen && (
           <motion.div
+            id="mobile-menu"
             initial={{ opacity: 0, y: "-100%" }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: "-100%" }}
             transition={{ duration: 0.3, ease: "easeInOut" }}
             className="fixed inset-0 z-40 bg-background md:hidden"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Mobile navigation"
           >
             <div className="container mx-auto px-4 h-full">
               <div className="flex items-center justify-between h-20">
                 <Link href="/" onClick={() => setIsMenuOpen(false)}>
                     <Logo />
                 </Link>
-                <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)}>
+                <Button variant="ghost" size="icon" onClick={() => setIsMenuOpen(false)} aria-label="Close menu">
                   <X className="h-6 w-6" />
                   <span className="sr-only">Close menu</span>
                 </Button>
               </div>
-              <nav className="flex flex-col items-center justify-center space-y-8 mt-16">
+              <nav className="flex flex-col items-center justify-center space-y-8 mt-16" aria-label="Mobile Primary">
                 {navLinks.map((link) => (
                   <Link
                     key={link.href}
